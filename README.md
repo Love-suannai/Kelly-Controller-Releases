@@ -15,7 +15,7 @@ Kelly KAC 交流控制器 Android 调试客户端。
 
 ## 当前版本
 
-- 2.2.3（versionCode 23）
+- 2.2.4（versionCode 24）
 
 ## 主要功能
 
